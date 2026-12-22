@@ -3,7 +3,7 @@
 
 package:
   name: r-redlistr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f46c59f5c5aa9c2010aa50ec9ba699402a87e9e366f415c0da630d467801cfd8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
